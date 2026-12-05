@@ -86,7 +86,8 @@ if (selfCheck) selfCheck.addEventListener('submit', event => {
   selected.filter(input => input.value !== 'independent').forEach(input => {
     const item = document.createElement('li');
     const link = document.createElement('a');
-    link.href = input.value;
+    if (!/^lessons\/[a-z-]+\.html$/.test(input.value)) return;
+    link.href = `lessons/${encodeURIComponent(input.value.slice(8, -5))}.html`;
     link.textContent = input.dataset.label;
     item.append(link);
     list.append(item);
