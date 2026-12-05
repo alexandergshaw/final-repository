@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About and Contact | Riley Chen</title><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script></head>
+<body>
+  <a class="skip-link" href="#main">Skip to Main Content</a>
+  <header class="site-header"><a class="brand" href="index.html">Riley Chen <span> / Design &amp; Field Notes</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html">Projects</a><a aria-current="page" href="about.html">About and Contact</a><a href="guide.html">Concept Guide</a></nav><button class="notes-toggle" type="button" aria-pressed="false">Hide Teaching Notes</button></header>
+  <main id="main">
+    <section id="about-riley"><p class="eyebrow">A little about me</p><h1>Curiosity Is a Design Practice.</h1><p class="lead">I’m Riley, a fictional designer who finds inspiration in trail maps, community spaces, and the details people often walk past.</p><p>I make approachable digital experiences that balance usefulness with a sense of discovery. Away from the screen, I keep a notebook for sketches, questions, and the occasional very muddy route.</p></section>
+    <section id="contact"><p class="eyebrow">Say hello</p><h2>Start a Conversation</h2><p>Have an idea or a question about the work? Try the form below. This demonstration stays in your browser and does not send a message.</p>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" aria-describedby="name-error"><p class="error" id="name-error" aria-live="polite"></p></div>
+        <div class="field" id="email-field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error"><p class="error" id="email-error" aria-live="polite"></p>
+          <aside class="teaching-note"><strong>Form Validation.</strong> Submit an empty form, then try an invalid email. Correct the email and its field-specific message clears; submit again to see a local preview. <a href="lessons/form-validation.html">Walk through form validation</a>.</aside>
+          <aside class="teaching-note"><strong>Model Peer Review: Accessible Labels.</strong> Click “Email” above this box. Focus moves into the field because its label is connected to the input. <a href="lessons/model-peer-review.html">Read the review that recommended this revision</a>.</aside>
+        </div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" aria-describedby="message-error"></textarea><p class="error" id="message-error" aria-live="polite"></p></div>
+        <button class="button" type="submit">Preview Message</button>
+      </form>
+      <div class="preview" id="message-preview" hidden tabindex="-1"><h3>Local Message Preview</h3><p>This is a preview only; no message was sent.</p><p><strong>Name:</strong> <span id="preview-name"></span><br><strong>Email:</strong> <span id="preview-email"></span></p><p><strong>Message:</strong> <span id="preview-message"></span></p></div>
+      <aside class="teaching-note"><strong>Accessibility Checks With WAVE.</strong> Check this form’s labels and errors with WAVE, then locate any flagged element on the page. <a href="lessons/wave.html">Follow the WAVE audit steps</a>.</aside>
+    </section>
+  </main>
+  <footer><p>Riley Chen · A fictional portfolio for learning in public.</p><a href="guide.html">Explore the Concept Guide</a></footer>
+</body></html>
