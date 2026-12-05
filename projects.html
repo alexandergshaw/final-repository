@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Projects | Riley Chen</title><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script></head>
+<body>
+  <a class="skip-link" href="#main">Skip to Main Content</a>
+  <header class="site-header"><a class="brand" href="index.html">Riley Chen <span> / Design &amp; Field Notes</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="page" href="projects.html">Projects</a><a href="about.html">About and Contact</a><a href="guide.html">Concept Guide</a></nav><button class="notes-toggle" type="button" aria-pressed="false">Hide Teaching Notes</button></header>
+  <main id="main">
+    <p class="eyebrow">Selected work / 2023–2025</p>
+    <h1>Small Details, Wider Horizons.</h1>
+    <p class="lead">These projects bring observation, clear information, and a little curiosity together.</p>
+    <section id="projects-grid">
+      <h2>Selected Projects</h2>
+      <div class="project-grid">
+        <article class="project-card" id="trail-project">
+          <figure><img src="assets/trail.svg" alt="Illustration of a winding path through green mountains beneath a warm sun"><figcaption>Trail Notes · A path through the foothills.</figcaption></figure>
+          <aside class="teaching-note"><strong>Gestalt Proximity.</strong> Look at the space between this trail illustration and its caption. The caption sits closer to this image than to the next project, so they read as a group. <a href="lessons/gestalt-proximity.html">See the proximity lesson</a>.</aside>
+          <h3>Trail Notes</h3><p>An interactive collection that turns small observations from the trail into a welcoming record of place.</p><a href="#trail-notes">Explore Field Notes →</a>
+        </article>
+        <article class="project-card" id="wayfinding-project"><p class="eyebrow">Identity / 2024</p><h3>Neighborhood Wayfinding</h3><p>A friendly signage system for a community garden, designed to help first-time visitors find gathering places and accessible paths.</p><a href="#trail-notes">Explore Field Notes →</a></article>
+        <article class="project-card"><p class="eyebrow">Editorial / 2023</p><h3>Seasonal Table</h3><p>A compact digital field guide to local produce, pairing simple illustrations with practical growing and cooking notes.</p><a href="about.html#about-riley">Learn About Riley →</a></article>
+      </div>
+      <aside class="teaching-note"><strong>Responsive Layout Testing.</strong> <span id="grid-state">The cards respond to the window width.</span> Resize this window and watch these same cards move. <a href="lessons/responsive-layout.html">Find the grid’s media queries</a>.</aside>
+      <aside class="teaching-note"><strong>Gestalt Similarity.</strong> Compare the “Explore Field Notes” links in Trail Notes and Neighborhood Wayfinding. Their matching style signals a shared destination. <a href="lessons/gestalt-similarity.html">Explore similarity across these links</a>.</aside>
+      <aside class="teaching-note"><strong>File Organization and Relative Paths.</strong> The trail illustration comes from <code>assets/trail.svg</code>. Open the lesson to trace that path from this page. <a href="lessons/file-organization.html">Trace the image and stylesheet paths</a>.</aside>
+    </section>
+    <section id="trail-notes">
+      <p class="eyebrow">Featured project</p><h2>Trail Notes</h2>
+      <p>Three moments from a fictional weekend in the foothills. Open an entry to read the observation without leaving the page.</p>
+      <div class="entry-list">
+        <article class="entry" id="first-entry">
+          <p class="eyebrow">01 / Morning</p><h3>At the Trailhead</h3>
+          <button class="disclosure" type="button" aria-expanded="false" aria-controls="note-trailhead">Open Field Note</button>
+          <div class="entry-body" id="note-trailhead" hidden><p>The first light catches on the wet grass. A hand-drawn map at the trailhead reminds me that a useful guide can be both practical and full of personality.</p></div>
+          <aside class="teaching-note"><strong>JavaScript and DOM Manipulation.</strong> <span class="disclosure-state">This entry is closed. Press “Open Field Note” to reveal its notes without loading another page.</span> <a href="lessons/dom-manipulation.html">Inspect the disclosure code</a>.</aside>
+          <aside class="teaching-note"><strong>Keyboard Navigation and Focus.</strong> Tab to the field-note button, activate it with Enter or Space, and Tab to the next control. Notice the rust-colored focus outline. <a href="lessons/keyboard-focus.html">Practice keyboard navigation</a>.</aside>
+        </article>
+        <article class="entry"><p class="eyebrow">02 / Midday</p><h3>Under the Pines</h3><button class="disclosure" type="button" aria-expanded="false" aria-controls="note-pines">Open Field Note</button><div class="entry-body" id="note-pines" hidden><p>Pine needles soften the sound of footsteps. I pause to sketch the overlapping shadows and write down the scent of warm resin.</p></div></article>
+        <article class="entry"><p class="eyebrow">03 / Afternoon</p><h3>Overlook</h3><button class="disclosure" type="button" aria-expanded="false" aria-controls="note-overlook">Open Field Note</button><div class="entry-body" id="note-overlook" hidden><p>From the ridge, the path becomes a thin line through the valley. The view is a reminder to leave space in a composition for the eye to wander.</p></div></article>
+      </div>
+      <aside class="teaching-note"><strong>Portfolio Showcase.</strong> Open the first entry as a visitor task, then use the guided route to explain how it works. <a href="lessons/portfolio-showcase.html">Start the showcase route</a>.</aside>
+      <aside class="teaching-note"><strong>Course Reflection.</strong> Think about what making this interaction required. Read Riley’s fictional reflection, then connect it to your own work. <a href="lessons/course-reflection.html">Read the model reflection</a>.</aside>
+    </section>
+  </main>
+  <footer><p>Riley Chen · A fictional portfolio for learning in public.</p><a href="guide.html">Explore the Concept Guide</a></footer>
+</body></html>
